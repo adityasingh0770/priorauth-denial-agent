@@ -1,0 +1,71 @@
+{
+  "claims": 40,
+  "accuracy": 0.875,
+  "macro_f1": 0.841,
+  "denial_catch_rate": 0.95,
+  "clean_claim_pass_rate": 0.9,
+  "retrieval_recall_at_1": 1.0,
+  "retrieval_recall_at_3": 1.0,
+  "grounded_citations": "17/17",
+  "avg_tool_calls": 3.98,
+  "per_decision": {
+    "SUBMIT": {
+      "precision": 0.947,
+      "recall": 0.9,
+      "f1": 0.923,
+      "support": 20
+    },
+    "REQUEST_AUTH": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "ADD_DOCUMENTATION": {
+      "precision": 0.6,
+      "recall": 0.857,
+      "f1": 0.706,
+      "support": 7
+    },
+    "FIX_CODING": {
+      "precision": 1.0,
+      "recall": 0.833,
+      "f1": 0.909,
+      "support": 6
+    },
+    "ESCALATE": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "support": 2
+    }
+  },
+  "gold_distribution": {
+    "SUBMIT": 20,
+    "ESCALATE": 2,
+    "ADD_DOCUMENTATION": 7,
+    "REQUEST_AUTH": 5,
+    "FIX_CODING": 6
+  },
+  "confusion": {
+    "SUBMIT": {
+      "SUBMIT": 18,
+      "ADD_DOCUMENTATION": 2
+    },
+    "REQUEST_AUTH": {
+      "REQUEST_AUTH": 5
+    },
+    "ADD_DOCUMENTATION": {
+      "ADD_DOCUMENTATION": 6,
+      "SUBMIT": 1
+    },
+    "FIX_CODING": {
+      "FIX_CODING": 5,
+      "ADD_DOCUMENTATION": 1
+    },
+    "ESCALATE": {
+      "ADD_DOCUMENTATION": 1,
+      "ESCALATE": 1
+    }
+  }
+}

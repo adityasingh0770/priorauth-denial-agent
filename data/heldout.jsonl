@@ -1,0 +1,40 @@
+{"claim_id": "H01", "cpt": "72148", "icd10": ["M54.16"], "auth_number": "PA55121", "note": "62M with sciatica x 3 months. Has done a full course of physical therapy (7 weeks) and gabapentin without benefit.", "gold": "SUBMIT"}
+{"claim_id": "H02", "cpt": "72148", "icd10": ["M51.26"], "auth_number": "PA55122", "note": "Lumbar radicular pain. Completed physio for 1.5 months. Still unable to work.", "gold": "SUBMIT"}
+{"claim_id": "H03", "cpt": "72148", "icd10": ["M54.16"], "auth_number": "PA55123", "note": "Back pain radiating to the left foot since a lifting injury. Has been taking naproxen since mid-October and attending PT twice weekly.", "gold": "ESCALATE"}
+{"claim_id": "H04", "cpt": "72148", "icd10": ["M54.17"], "auth_number": "PA55124", "note": "New onset urinary incontinence and perineal numbness with low back pain. Concern for cauda equina syndrome.", "gold": "SUBMIT"}
+{"claim_id": "H05", "cpt": "72148", "icd10": ["M48.061"], "auth_number": "PA55125", "note": "Neurogenic claudication. PT for 3 weeks. No red flags.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H06", "cpt": "72148", "icd10": ["M54.16"], "auth_number": null, "note": "Radiculopathy, failed 8 weeks of PT and NSAIDs.", "gold": "REQUEST_AUTH"}
+{"claim_id": "H07", "cpt": "72148", "icd10": ["Z00.00"], "auth_number": "PA55127", "note": "Annual physical; patient asks for a spine MRI. Six weeks of physical therapy last year.", "gold": "FIX_CODING"}
+{"claim_id": "H08", "cpt": "72148", "icd10": ["M54.16"], "auth_number": "PA55128", "note": "Sciatica for two weeks. Patient refuses physical therapy and wants imaging.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H09", "cpt": "72148", "icd10": ["M51.26"], "auth_number": "PA55129", "note": "Herniated disc on exam findings. Worsening numbness and weakness over the past week despite rest.", "gold": "SUBMIT"}
+{"claim_id": "H10", "cpt": "72148", "icd10": ["M54.16"], "auth_number": "PA55130", "note": "Low back and leg pain. Chiropractic care for 6 weeks with no improvement.", "gold": "SUBMIT"}
+{"claim_id": "H11", "cpt": "73721", "icd10": ["S83.241A"], "auth_number": "PA55131", "note": "Soccer injury last week, knee swollen with a tense effusion and unable to bear weight.", "gold": "SUBMIT"}
+{"claim_id": "H12", "cpt": "73721", "icd10": ["M17.11"], "auth_number": "PA55132", "note": "Knee OA. Using a knee brace and diclofenac gel for 3 weeks.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H13", "cpt": "73721", "icd10": ["M23.211"], "auth_number": "PA55133", "note": "Knee pain with clicking. Completed 6 weeks of PT.", "gold": "SUBMIT"}
+{"claim_id": "H14", "cpt": "73721", "icd10": ["M23.211"], "auth_number": null, "note": "Knee keeps locking. Needs MRI.", "gold": "REQUEST_AUTH"}
+{"claim_id": "H15", "cpt": "73721", "icd10": ["M79.661"], "auth_number": "PA55135", "note": "Calf pain, completed 5 weeks of physical therapy.", "gold": "FIX_CODING"}
+{"claim_id": "H16", "cpt": "70450", "icd10": ["S06.0X1A"], "auth_number": null, "note": "Fell from a ladder, hit head, vomiting twice.", "gold": "SUBMIT"}
+{"claim_id": "H17", "cpt": "70450", "icd10": ["R42"], "auth_number": null, "note": "Recurrent dizziness for a month.", "gold": "SUBMIT"}
+{"claim_id": "H18", "cpt": "70450", "icd10": ["K29.70"], "auth_number": null, "note": "Gastritis follow-up.", "gold": "FIX_CODING"}
+{"claim_id": "H19", "cpt": "95810", "icd10": ["G47.33"], "auth_number": "PA55139", "note": "Suspected OSA. A home study was attempted but the oximeter fell off and the study was inconclusive.", "gold": "SUBMIT"}
+{"claim_id": "H20", "cpt": "95810", "icd10": ["G47.33"], "auth_number": "PA55140", "note": "Snoring and fatigue. Patient prefers to sleep in a lab.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H21", "cpt": "95810", "icd10": ["G47.33"], "auth_number": "PA55141", "note": "OSA workup in a patient with ALS, a neuromuscular disease, so home testing is not suitable.", "gold": "SUBMIT"}
+{"claim_id": "H22", "cpt": "95810", "icd10": ["G47.33"], "auth_number": null, "note": "Home sleep apnea test was non-diagnostic.", "gold": "REQUEST_AUTH"}
+{"claim_id": "H23", "cpt": "97110", "icd10": ["M75.101"], "auth_number": null, "visit_number": 6, "note": "PT visit 6 for rotator cuff tendinopathy.", "gold": "SUBMIT"}
+{"claim_id": "H24", "cpt": "97110", "icd10": ["M75.101"], "auth_number": null, "visit_number": 13, "note": "PT visit 13 for shoulder.", "gold": "REQUEST_AUTH"}
+{"claim_id": "H25", "cpt": "29881", "icd10": ["M23.211"], "auth_number": "PA55145", "note": "MRI revealed a radial tear of the lateral meniscus. Eight weeks of physical therapy and a cortisone injection failed.", "gold": "SUBMIT"}
+{"claim_id": "H26", "cpt": "29881", "icd10": ["M23.211"], "auth_number": "PA55146", "note": "Clinical exam suggests a meniscal tear, McMurray positive. Completed 10 weeks of PT.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H27", "cpt": "29881", "icd10": ["M17.11"], "auth_number": "PA55147", "note": "Knee osteoarthritis, MRI shows degenerative changes and a meniscal tear. PT for 12 weeks.", "gold": "FIX_CODING"}
+{"claim_id": "H28", "cpt": "93306", "icd10": ["I48.91"], "auth_number": null, "note": "New atrial fibrillation.", "gold": "SUBMIT"}
+{"claim_id": "H29", "cpt": "93306", "icd10": ["R06.02"], "auth_number": null, "note": "Shortness of breath on exertion.", "gold": "SUBMIT"}
+{"claim_id": "H30", "cpt": "93306", "icd10": ["Z00.00"], "auth_number": null, "note": "Routine physical, patient wants a heart check.", "gold": "FIX_CODING"}
+{"claim_id": "H31", "cpt": "43644", "icd10": ["E66.01", "Z68.41"], "auth_number": "PA55151", "note": "BMI 47. Completed a 6-month supervised program through the bariatric clinic.", "gold": "SUBMIT"}
+{"claim_id": "H32", "cpt": "43644", "icd10": ["E66.01", "Z68.35"], "auth_number": "PA55152", "note": "BMI is 35.8 with poorly controlled T2DM. Completed a six-month supervised nutrition program.", "gold": "SUBMIT"}
+{"claim_id": "H33", "cpt": "43644", "icd10": ["E66.01", "Z68.41"], "auth_number": "PA55153", "note": "BMI of 41. Attended 3 months of a supervised weight program.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H34", "cpt": "43644", "icd10": ["E66.01", "Z68.33"], "auth_number": "PA55154", "note": "BMI 33 with hypertension. Completed a 6-month supervised program.", "gold": "FIX_CODING"}
+{"claim_id": "H35", "cpt": "81162", "icd10": ["Z80.3"], "auth_number": "PA55155", "note": "Her daughter was diagnosed with breast cancer at 38.", "gold": "SUBMIT"}
+{"claim_id": "H36", "cpt": "81162", "icd10": ["Z80.3"], "auth_number": "PA55156", "note": "Grandmother had breast cancer at 80. No other family history.", "gold": "ADD_DOCUMENTATION"}
+{"claim_id": "H37", "cpt": "81162", "icd10": ["Z80.3"], "auth_number": null, "note": "Sister with breast cancer.", "gold": "REQUEST_AUTH"}
+{"claim_id": "H38", "cpt": "J0897", "icd10": ["M81.0"], "auth_number": "PA55158", "note": "Postmenopausal osteoporosis, DEXA T-score of -3.1 at the femoral neck.", "gold": "SUBMIT"}
+{"claim_id": "H39", "cpt": "J0897", "icd10": ["M81.0"], "auth_number": "PA55159", "note": "Hip fracture after a fall from standing. T-score -2.2.", "gold": "SUBMIT"}
+{"claim_id": "H40", "cpt": "20610", "icd10": ["M17.11"], "auth_number": null, "note": "Knee joint injection for osteoarthritis.", "gold": "ESCALATE"}
