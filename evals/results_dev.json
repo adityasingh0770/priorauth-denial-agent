@@ -4,9 +4,9 @@
   "macro_f1": 1.0,
   "denial_catch_rate": 1.0,
   "clean_claim_pass_rate": 1.0,
-  "retrieval_recall_at_1": 0.97,
+  "retrieval_recall_at_1": 0.949,
   "retrieval_recall_at_3": 1.0,
-  "grounded_citations": "50/50",
+  "grounded_citations": "49/49",
   "avg_tool_calls": 3.93,
   "per_decision": {
     "SUBMIT": {

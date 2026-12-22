@@ -11,7 +11,7 @@ import json
 import random
 from pathlib import Path
 
-rng = random.Random(37)
+rng = random.Random(2026)
 
 # ---------------------------------------------------------------- phrase banks
 PT_LONG = [

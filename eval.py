@@ -4,7 +4,7 @@ Usage: python eval.py                                 (dev set)
        python eval.py data/heldout.jsonl heldout     (held-out test set)
 """
 import json
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 from priorauth_agent.agent import Agent, DECISIONS
@@ -45,12 +45,12 @@ def main(path="data/claims.jsonl", tag="dev"):
 
     # retrieval: does BM25 over the note text alone find the right policy in the top 3?
     covered = [c for c in claims if c["cpt"] in BY_CPT]
-    r1 = r3 = 0
+    hit1 = hit3 = 0
     for c in covered:
         ids = [r["policy_id"] for r in search_policies(c["note"] + " " + c["cpt"], k=3)["results"]]
         want = BY_CPT[c["cpt"]]["id"]
-        r1 += ids[:1] == [want]
-        r3 += want in ids
+        hit1 += ids[:1] == [want]
+        hit3 += want in ids
     cited = [p for p in preds if p["evidence"]]
     grounded = sum(all(e in c["note"] for e in p["evidence"]) for p, c in zip(preds, claims) if p["evidence"])
     tool_calls = sum(len(p["trace"]) for p in preds)
@@ -58,7 +58,7 @@ def main(path="data/claims.jsonl", tag="dev"):
     results = {
         "claims": n, "accuracy": round(correct / n, 3), "macro_f1": round(macro_f1, 3),
         "denial_catch_rate": round(caught / len(risky), 3), "clean_claim_pass_rate": round(passed / len(clean), 3),
-        "retrieval_recall_at_1": round(r1 / len(covered), 3), "retrieval_recall_at_3": round(r3 / len(covered), 3),
+        "retrieval_recall_at_1": round(hit1 / len(covered), 3), "retrieval_recall_at_3": round(hit3 / len(covered), 3),
         "grounded_citations": f"{grounded}/{len(cited)}", "avg_tool_calls": round(tool_calls / n, 2),
         "per_decision": per, "gold_distribution": dict(Counter(gold)),
         "confusion": {g: dict(Counter(p for gg, p in zip(gold, pred) if gg == g)) for g in DECISIONS},

@@ -1,5 +1,15 @@
 # Prior-Auth & Denial Prevention Agent
 
+## Why I built this
+
+A large share of medical claims get denied for avoidable reasons: no prior authorization
+on file, a diagnosis code that doesn't support the procedure, or a note that never states
+why the service was needed. Each denial means rework or an appeal weeks later. I wanted to
+see how far a small, auditable agent could get at catching these *before* a claim goes out,
+and to measure it honestly on cases it wasn't built on.
+
+## What it does
+
 A pre-bill claim review agent. For each claim it finds the payer policy for the service,
 checks the diagnosis codes, checks prior authorization, reads the clinical note for
 medical-necessity evidence, verifies its own citations, and returns a structured decision:
